@@ -1,0 +1,19 @@
+git init
+
+git add "file name"
+
+git commit -m "message"
+
+git log
+
+git log --oneline
+
+git branch
+
+git checkout -b "branch name"
+
+git switch "branch name""
+
+git branch -D "branch name"
+
+
