@@ -16,4 +16,10 @@ git switch "branch name""
 
 git branch -D "branch name"
 
+git clone "http"
 
+git remote -v
+
+git remote set-url origin "ssh url"
+
+git push origin main
