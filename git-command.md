@@ -23,3 +23,11 @@ git remote -v
 git remote set-url origin "ssh url"
 
 git push origin main
+
+git pull origin main
+
+git rebase
+
+git rebase origin/main
+
+
